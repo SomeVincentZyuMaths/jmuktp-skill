@@ -1,0 +1,11 @@
+{
+  "name": "jmuktp",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

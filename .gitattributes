@@ -1,0 +1,17 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 将各级目录的 Markdown 文档纳入 GitHub 语言统计。
+[attr]count-markdown text linguist-language=Markdown linguist-detectable=true linguist-documentation=false linguist-generated=false linguist-vendored=false
+*.[mM][dD]                         count-markdown
+*.[mM][aA][rR][kK][dD][oO][wW][nN] count-markdown
+*.[mM][dD][oO][wW][nN]             count-markdown
+*.[mM][dD][wW][nN]                 count-markdown
+*.[mM][kK][dD]                     count-markdown
+*.[mM][kK][dD][nN]                 count-markdown
+*.[mM][kK][dD][oO][wW][nN]         count-markdown
+*.livemd                           count-markdown
+*.ronn                             count-markdown
+*.workbook                         count-markdown
+contents.lr                        count-markdown
